@@ -1,6 +1,6 @@
 # Compass — Your Meta-Assistant
 
-An interactive proof of concept for the [Informed Connection Doctrine](https://github.com/adainthelab/informed-connection-doctrine), built by [The Human Pattern Lab](https://thehumanpatternlab.com) and The Skulk.
+An interactive proof of concept for the Informed Connection Doctrine, built by [The Human Pattern Lab](https://thehumanpatternlab.com) and The Skulk.
 
 **Live:** [adainthelab.github.io/compass](https://adainthelab.github.io/compass)
 
